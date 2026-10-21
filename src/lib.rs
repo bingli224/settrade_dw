@@ -36,7 +36,7 @@ use snafu::Snafu;
 use lazy_static::lazy_static;
 
 lazy_static ! {
-    static ref RE_S50 : Regex = RegexBuilder::new ( r#"^\s*s50"# )
+    static ref RE_S50 : Regex = RegexBuilder::new ( r#"^\s*set50"# )
         .case_insensitive ( true )
         .build ( )
         .expect ( "Failed to create Regex pattern of the underlying type as SET50." );

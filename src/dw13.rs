@@ -196,14 +196,14 @@ impl DWPriceTable for DW13 {
                             idx_column_offset += 1;
                         } else {
                             if let Some ( price_match ) = price_capture.get ( 1 ) {
-                                if let Ok ( price ) = price_match.as_str ( ).parse ( ) {
+                                if let Ok ( price ) = price_match.as_str ( ).replace(',', "").parse ( ) {
                                     dw_price_list.push ( price );
                                 }
                             }
                         }
                     } else {
                         if let Some ( price_match ) = price_capture.get ( 1 ) {
-                            if let Ok ( price ) = price_match.as_str ( ).parse::<f32> ( ) {
+                            if let Ok ( price ) = price_match.as_str ( ).replace(',', "").parse::<f32> ( ) {
                                 found_underlying_price = true;
 
                                 if dw_info.side == DWSide::C && RE_S50.is_match ( &*dw_info.symbol ) {
@@ -409,10 +409,8 @@ pub mod dw13_tests {
             result.insert ( "".to_owned ( ).into_boxed_str ( ), target_html!().to_owned ( ) );
         } );
         
-        println!("TEST: DWInfo::from(symbol): {:?}", DWInfo::from_str("DW13C0000A"));
         let out = DW13::get_underlying_dw_price_table(& DWInfo::from_str ( "DW13C0000A" ).unwrap ( ) )
             .await;
-        println!("TEST: DW13::get_underlying_dw_price_table(..): {:?}", out);
         
         assert ! ( out.is_ok ( ) );
         
