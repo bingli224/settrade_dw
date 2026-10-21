@@ -10,7 +10,6 @@ use crate::{DEFAULT_PRICE_DIGIT, instrument::{
             Error,
         },
     }};
-use async_trait::async_trait;
 
 use serde_json;
 use log::debug;
@@ -46,7 +45,7 @@ use super::reqwest_mock::HTML_MAP;
 #[cfg(test)]
 use super::reqwest_mock::Client;
 
-use std::collections::HashMap;
+use ahash::AHashMap as HashMap;
 
 use regex::{
     Regex,
@@ -238,7 +237,6 @@ impl DW28 {
     }
 }
 
-#[async_trait(?Send)]
 impl DWPriceTable for DW28 {
     type UnderlyingType = i32;
     type DWType = f32;

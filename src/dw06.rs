@@ -13,7 +13,6 @@ use crate::{
     RE_S50,
     DEFAULT_PRICE_DIGIT,
 };
-use async_trait::async_trait;
 
 use serde::{Deserializer, Deserialize};
 use serde_json;
@@ -241,9 +240,7 @@ macro_rules ! client_get {
     } }
 }
 
-use std::{
-    collections::HashMap,
-};
+use ahash::AHashMap as HashMap;
 
 #[cfg(test)]
 macro_rules! target_html_compressed_s50_call {
@@ -265,7 +262,6 @@ macro_rules! DW_PRICE_TABLE_URL {
     };
 }
 
-#[async_trait(?Send)]
 impl DWPriceTable for DW06 {
     type UnderlyingType = i32;
     type DWType = f32;

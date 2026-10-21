@@ -13,7 +13,6 @@ use crate::{
     RE_S50,
     DEFAULT_PRICE_DIGIT,
 };
-use async_trait::async_trait;
 
 #[cfg(test)]
 #[allow(unused_imports)]
@@ -57,9 +56,7 @@ use crate::reqwest_mock::HTML_MAP;
 #[cfg(test)]
 use crate::reqwest_mock::Client;
 
-use std::{
-    collections::HashMap,
-};
+use ahash::AHashMap as HashMap;
 
 use regex::{
     Regex,
@@ -109,7 +106,6 @@ macro_rules! DW_PRICE_TABLE_URL {
     };
 }
 
-#[async_trait(?Send)]
 impl DWPriceTable for DW13 {
     type UnderlyingType = i32;
     type DWType = f32;
@@ -364,7 +360,6 @@ mock! {
     
     use futures::future::Future;
 
-    #[async_trait]
     impl DWPriceTable <i32, f32> for DW13 {
         async fn get_underlying_dw_price_table ( dw_info: &DWInfo ) -> Future<Output=Result<HashMap<i32, Vec<f32>>, ()>> {
             let now = get_latest_working_date_time ( );

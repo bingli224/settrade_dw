@@ -16,7 +16,7 @@ mod reqwest_mock;
 #[cfg(test)]
 mod testing;
 
-use std::collections::HashMap;
+use ahash::AHashMap as HashMap;
 use chrono::{
     Duration,
     Local,
@@ -52,7 +52,6 @@ pub mod dw13;
 // #[cfg(test)]
 // mod dw13 {
 //     use super::*;
-//     use async_trait::async_trait;
     
 //     // mock target
 //     use crate::instrument::dw::*;
@@ -62,7 +61,6 @@ pub mod dw13;
 //     pub static mut LAST_DW_SYMBOL: String = String::new();
 //     pub static mut COUNT: u32 = 0;
 
-//     #[async_trait(?Send)]
 //     impl DWPriceTable for DW13 {
 //         type UnderlyingType = i32;
 //         type DWType = f32;
@@ -84,7 +82,6 @@ pub mod dw28;
 // #[cfg(test)]
 // mod dw28 {
 //     use super::*;
-//     use async_trait::async_trait;
     
 //     // mock target
 //     use crate::instrument::dw::*;
@@ -94,7 +91,6 @@ pub mod dw28;
 //     pub static mut LAST_DW_SYMBOL: String = String::new();
 //     pub static mut COUNT: u32 = 0;
 
-//     #[async_trait(?Send)]
 //     impl DWPriceTable for DW28 {
 //         type UnderlyingType = i32;
 //         type DWType = f32;
@@ -319,7 +315,6 @@ pub mod instrument {
     }
 
     pub mod dw {
-        use async_trait::async_trait;
         use chrono::NaiveDate;
         use super::*;
         /*
@@ -328,7 +323,7 @@ pub mod instrument {
         */
         
         /// Trait of DW price table
-        #[async_trait(?Send)]
+        #[trait_variant::make(Send)]
         pub trait DWPriceTable {
             type UnderlyingType: PartialOrd + std::fmt::Debug;
             type DWType: PartialOrd + std::fmt::Debug;
@@ -750,7 +745,6 @@ pub mod instrument {
             }
         }
         
-        #[async_trait(?Send)]
         impl DWPriceTable for DWInfo {
             type UnderlyingType = i32;
             type DWType = f32;
