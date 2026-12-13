@@ -58,6 +58,26 @@ fn test_re_dw_data() {
     assert!(res.is_some());
     let res = res.unwrap().as_str();
     assert_eq!(res, r#"{"Bid":0.69,"Ask":0.7,"UBid":90680,"UAsk":90680},{"Bid":0.68,"Ask":0.69,"UBid":90630,"UAsk":90630},{"Bid":0.67,"Ask":0.68,"UBid":90590,"UAsk":90590}"#);
+
+    let test_str = r#""123"LiveMatrix":[asd]"#;
+    let mut captures = RE_DW_DATA.captures_iter(test_str);
+    let res = captures.next();
+    assert!(res.is_some());
+    let res = res.unwrap();
+    let res = res.get(1);
+    assert!(res.is_some());
+    let res = res.unwrap().as_str();
+    assert_eq!(res, r#"asd"#);
+
+    let test_str = r#""LiveMatrix" :    [asd]"#;
+    let mut captures = RE_DW_DATA.captures_iter(test_str);
+    let res = captures.next();
+    assert!(res.is_some());
+    let res = res.unwrap();
+    let res = res.get(1);
+    assert!(res.is_some());
+    let res = res.unwrap().as_str();
+    assert_eq!(res, r#"asd"#);
 }
 
 // unused
@@ -191,7 +211,7 @@ impl DWPricePair for DW28 {
         let live_matrix = RE_DW_DATA.captures_iter ( content.as_str ( ) )
             .filter_map ( |captures| captures.get ( 1 ) )
             .next()
-            .ok_or(Error::DataNotFound { symbol: dw_info.symbol.clone(), info: Some("Failed to find LiveMatrix data in DW price table.".to_owned()) })
+            .ok_or(Error::DataNotFound { symbol: dw_info.symbol.clone(), info: Some(format!("Failed to find LiveMatrix data in DW price table:\n\n{}", content.as_str())) })
             ?
             .as_str()
             ;
@@ -257,10 +277,14 @@ impl DWPriceTable for DW28 {
                 DW_PRICE_TABLE_URL ! ( dw_info.symbol )
                     .as_str ( )
             )
+            .header("user-agent", "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0")
             .send ( )
             .await
             .map_err(|e| Error::FailedConnection { symbol: dw_info.symbol.clone(), info: Some(format!("Failed to connect to thaidw.com to get DW data: {}", e.to_string())) })
             ?
+            ;
+
+        let content = content
             .text ( )
             .await
             .map_err(|e| Error::FailedConnection { symbol: dw_info.symbol.clone(), info: Some(format!("Failed to get text data from thaidw.com: {}", e.to_string())) })
@@ -270,7 +294,7 @@ impl DWPriceTable for DW28 {
         let live_matrix = RE_DW_DATA.captures_iter ( content.as_str ( ) )
             .filter_map ( |captures| captures.get ( 1 ) )
             .next()
-            .ok_or(Error::DataNotFound { symbol: dw_info.symbol.clone(), info: Some("Failed to find LiveMatrix data in DW price table.".to_owned()) })
+            .ok_or(Error::DataNotFound { symbol: dw_info.symbol.clone(), info: Some(format!("Failed to find LiveMatrix data in DW price table:\n\n{}", content.as_str())) })
             ?
             .as_str()
             ;
