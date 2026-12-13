@@ -1,0 +1,489 @@
+{
+	"ResponseCode": 200,
+	"ResponseMessage": null,
+	"Language": null,
+	"Data": {
+		"DWCode": "HSI06P2408A",
+		"IssuerCode": "06",
+		"IssuerName": "KKPS",
+		"UnderlyCode": "HIQ4",
+		"UnderlyDisplay": "HSI AUG 24",
+		"UnderlyExchange": "HKFE",
+		"UnderlyType": "HSI",
+		"DWStatus": "NONE",
+		"DWType": "Put",
+		"IssuedDate": "\/Date(1714669200000)\/",
+		"LastTradingDay": "\/Date(1724864400000)\/",
+		"TotalTradingDay": 81,
+		"RemainTradingDay": 19,
+		"TradingDay": "\/Date(1722531600000)\/",
+		"ExercisePrice": 14800.0,
+		"ExerciseRatio": 0.00021,
+		"Gearing": 26.8,
+		"SensitivityTick": 0.00633,
+		"SensitivityPerIndexPoint": 157.9778831,
+		"ImpliedVolPercent": 33.00,
+		"HistoricalVolPercent": null,
+		"TimeDecayPerDay": -0.0049,
+		"TimeDecayPerDayPercent": -12.23,
+		"MoneynessPercent": -12.59,
+		"MoneynessStatus": "OTM",
+		"PremiumPercent": 13.70,
+		"Delta": -0.0001,
+		"FactSheetUrl": "https://media.kkpfg.com/dw-factsheet/HSI06P2408A-TH_FACTSHEET.pdf",
+		"LastUpdatePriceMatrix": "\/Date(1722591660000)\/",
+		"RedeemTableMsg": "KKPS will use commercially reasonable efforts in order to maintain stable indicative price tables. Nevertheless highly volatile FX and forward risk may cause changes in the mentioned indicative price tables. Therefore investors are highly recommended to check the latest updates on the DW06 website before making investment decisions.",
+		"DwPriceMatrixTable": {
+			"DateT1": "\/Date(1722531600000)\/",
+			"DateT2": "\/Date(1722790800000)\/",
+			"DateT3": "\/Date(1722877200000)\/",
+			"DateT4": "\/Date(1722963600000)\/",
+			"DateT5": "\/Date(1723050000000)\/",
+			"BidRows": [
+				{
+					"id": 268331.0,
+					"RowHighlight": false,
+					"UnderlyBidOffer": 16450.0,
+					"BidT1": 0.08,
+					"BidT2": 0.07,
+					"BidT3": null,
+					"BidT4": null,
+					"BidT5": null
+				},
+				{
+					"id": 268356.0,
+					"RowHighlight": false,
+					"UnderlyBidOffer": 16475.0,
+					"BidT1": 0.08,
+					"BidT2": 0.07,
+					"BidT3": null,
+					"BidT4": null,
+					"BidT5": null
+				},
+				{
+					"id": 268381.0,
+					"RowHighlight": false,
+					"UnderlyBidOffer": 16500.0,
+					"BidT1": 0.08,
+					"BidT2": 0.07,
+					"BidT3": null,
+					"BidT4": null,
+					"BidT5": null
+				},
+				{
+					"id": 268406.0,
+					"RowHighlight": false,
+					"UnderlyBidOffer": 16525.0,
+					"BidT1": 0.07,
+					"BidT2": 0.07,
+					"BidT3": null,
+					"BidT4": null,
+					"BidT5": null
+				},
+				{
+					"id": 268431.0,
+					"RowHighlight": false,
+					"UnderlyBidOffer": 16550.0,
+					"BidT1": 0.07,
+					"BidT2": 0.06,
+					"BidT3": null,
+					"BidT4": null,
+					"BidT5": null
+				},
+				{
+					"id": 268456.0,
+					"RowHighlight": false,
+					"UnderlyBidOffer": 16575.0,
+					"BidT1": 0.07,
+					"BidT2": 0.06,
+					"BidT3": null,
+					"BidT4": null,
+					"BidT5": null
+				},
+				{
+					"id": 268481.0,
+					"RowHighlight": false,
+					"UnderlyBidOffer": 16600.0,
+					"BidT1": 0.07,
+					"BidT2": 0.06,
+					"BidT3": null,
+					"BidT4": null,
+					"BidT5": null
+				},
+				{
+					"id": 268506.0,
+					"RowHighlight": false,
+					"UnderlyBidOffer": 16625.0,
+					"BidT1": 0.06,
+					"BidT2": 0.06,
+					"BidT3": null,
+					"BidT4": null,
+					"BidT5": null
+				},
+				{
+					"id": 268531.0,
+					"RowHighlight": false,
+					"UnderlyBidOffer": 16650.0,
+					"BidT1": 0.06,
+					"BidT2": 0.06,
+					"BidT3": null,
+					"BidT4": null,
+					"BidT5": null
+				},
+				{
+					"id": 268556.0,
+					"RowHighlight": false,
+					"UnderlyBidOffer": 16675.0,
+					"BidT1": 0.06,
+					"BidT2": 0.05,
+					"BidT3": null,
+					"BidT4": null,
+					"BidT5": null
+				},
+				{
+					"id": 268581.0,
+					"RowHighlight": false,
+					"UnderlyBidOffer": 16700.0,
+					"BidT1": 0.06,
+					"BidT2": 0.05,
+					"BidT3": null,
+					"BidT4": null,
+					"BidT5": null
+				},
+				{
+					"id": 268606.0,
+					"RowHighlight": false,
+					"UnderlyBidOffer": 16725.0,
+					"BidT1": 0.06,
+					"BidT2": 0.05,
+					"BidT3": null,
+					"BidT4": null,
+					"BidT5": null
+				},
+				{
+					"id": 268631.0,
+					"RowHighlight": false,
+					"UnderlyBidOffer": 16750.0,
+					"BidT1": 0.05,
+					"BidT2": 0.05,
+					"BidT3": null,
+					"BidT4": null,
+					"BidT5": null
+				},
+				{
+					"id": 268656.0,
+					"RowHighlight": false,
+					"UnderlyBidOffer": 16775.0,
+					"BidT1": 0.05,
+					"BidT2": 0.05,
+					"BidT3": null,
+					"BidT4": null,
+					"BidT5": null
+				},
+				{
+					"id": 268681.0,
+					"RowHighlight": false,
+					"UnderlyBidOffer": 16800.0,
+					"BidT1": 0.05,
+					"BidT2": 0.04,
+					"BidT3": null,
+					"BidT4": null,
+					"BidT5": null
+				},
+				{
+					"id": 268706.0,
+					"RowHighlight": false,
+					"UnderlyBidOffer": 16825.0,
+					"BidT1": 0.05,
+					"BidT2": 0.04,
+					"BidT3": null,
+					"BidT4": null,
+					"BidT5": null
+				},
+				{
+					"id": 268731.0,
+					"RowHighlight": false,
+					"UnderlyBidOffer": 16850.0,
+					"BidT1": 0.05,
+					"BidT2": 0.04,
+					"BidT3": null,
+					"BidT4": null,
+					"BidT5": null
+				},
+				{
+					"id": 268756.0,
+					"RowHighlight": false,
+					"UnderlyBidOffer": 16875.0,
+					"BidT1": 0.04,
+					"BidT2": 0.04,
+					"BidT3": null,
+					"BidT4": null,
+					"BidT5": null
+				},
+				{
+					"id": 268781.0,
+					"RowHighlight": false,
+					"UnderlyBidOffer": 16900.0,
+					"BidT1": 0.04,
+					"BidT2": 0.04,
+					"BidT3": null,
+					"BidT4": null,
+					"BidT5": null
+				},
+				{
+					"id": 268806.0,
+					"RowHighlight": false,
+					"UnderlyBidOffer": 16925.0,
+					"BidT1": 0.04,
+					"BidT2": 0.04,
+					"BidT3": null,
+					"BidT4": null,
+					"BidT5": null
+				},
+				{
+					"id": 268831.0,
+					"RowHighlight": true,
+					"UnderlyBidOffer": 16950.0,
+					"BidT1": 0.04,
+					"BidT2": 0.03,
+					"BidT3": null,
+					"BidT4": null,
+					"BidT5": null
+				},
+				{
+					"id": 268856.0,
+					"RowHighlight": false,
+					"UnderlyBidOffer": 16975.0,
+					"BidT1": 0.04,
+					"BidT2": 0.03,
+					"BidT3": null,
+					"BidT4": null,
+					"BidT5": null
+				},
+				{
+					"id": 268881.0,
+					"RowHighlight": false,
+					"UnderlyBidOffer": 17000.0,
+					"BidT1": 0.04,
+					"BidT2": 0.03,
+					"BidT3": null,
+					"BidT4": null,
+					"BidT5": null
+				},
+				{
+					"id": 268906.0,
+					"RowHighlight": false,
+					"UnderlyBidOffer": 17025.0,
+					"BidT1": 0.03,
+					"BidT2": 0.03,
+					"BidT3": null,
+					"BidT4": null,
+					"BidT5": null
+				},
+				{
+					"id": 268931.0,
+					"RowHighlight": false,
+					"UnderlyBidOffer": 17050.0,
+					"BidT1": 0.03,
+					"BidT2": 0.03,
+					"BidT3": null,
+					"BidT4": null,
+					"BidT5": null
+				},
+				{
+					"id": 268956.0,
+					"RowHighlight": false,
+					"UnderlyBidOffer": 17075.0,
+					"BidT1": 0.03,
+					"BidT2": 0.03,
+					"BidT3": null,
+					"BidT4": null,
+					"BidT5": null
+				},
+				{
+					"id": 268981.0,
+					"RowHighlight": false,
+					"UnderlyBidOffer": 17100.0,
+					"BidT1": 0.03,
+					"BidT2": 0.03,
+					"BidT3": null,
+					"BidT4": null,
+					"BidT5": null
+				},
+				{
+					"id": 269006.0,
+					"RowHighlight": false,
+					"UnderlyBidOffer": 17125.0,
+					"BidT1": 0.03,
+					"BidT2": 0.02,
+					"BidT3": null,
+					"BidT4": null,
+					"BidT5": null
+				},
+				{
+					"id": 269031.0,
+					"RowHighlight": false,
+					"UnderlyBidOffer": 17150.0,
+					"BidT1": 0.03,
+					"BidT2": 0.02,
+					"BidT3": null,
+					"BidT4": null,
+					"BidT5": null
+				},
+				{
+					"id": 269056.0,
+					"RowHighlight": false,
+					"UnderlyBidOffer": 17175.0,
+					"BidT1": 0.03,
+					"BidT2": 0.02,
+					"BidT3": null,
+					"BidT4": null,
+					"BidT5": null
+				},
+				{
+					"id": 269081.0,
+					"RowHighlight": false,
+					"UnderlyBidOffer": 17200.0,
+					"BidT1": 0.03,
+					"BidT2": 0.02,
+					"BidT3": null,
+					"BidT4": null,
+					"BidT5": null
+				},
+				{
+					"id": 269106.0,
+					"RowHighlight": false,
+					"UnderlyBidOffer": 17225.0,
+					"BidT1": 0.02,
+					"BidT2": 0.02,
+					"BidT3": null,
+					"BidT4": null,
+					"BidT5": null
+				},
+				{
+					"id": 269131.0,
+					"RowHighlight": false,
+					"UnderlyBidOffer": 17250.0,
+					"BidT1": 0.02,
+					"BidT2": 0.02,
+					"BidT3": null,
+					"BidT4": null,
+					"BidT5": null
+				},
+				{
+					"id": 269156.0,
+					"RowHighlight": false,
+					"UnderlyBidOffer": 17275.0,
+					"BidT1": 0.02,
+					"BidT2": 0.02,
+					"BidT3": null,
+					"BidT4": null,
+					"BidT5": null
+				},
+				{
+					"id": 269181.0,
+					"RowHighlight": false,
+					"UnderlyBidOffer": 17300.0,
+					"BidT1": 0.02,
+					"BidT2": 0.02,
+					"BidT3": null,
+					"BidT4": null,
+					"BidT5": null
+				},
+				{
+					"id": 269206.0,
+					"RowHighlight": false,
+					"UnderlyBidOffer": 17325.0,
+					"BidT1": 0.02,
+					"BidT2": 0.02,
+					"BidT3": null,
+					"BidT4": null,
+					"BidT5": null
+				},
+				{
+					"id": 269231.0,
+					"RowHighlight": false,
+					"UnderlyBidOffer": 17350.0,
+					"BidT1": 0.02,
+					"BidT2": 0.02,
+					"BidT3": null,
+					"BidT4": null,
+					"BidT5": null
+				},
+				{
+					"id": 269256.0,
+					"RowHighlight": false,
+					"UnderlyBidOffer": 17375.0,
+					"BidT1": 0.02,
+					"BidT2": 0.02,
+					"BidT3": null,
+					"BidT4": null,
+					"BidT5": null
+				},
+				{
+					"id": 269281.0,
+					"RowHighlight": false,
+					"UnderlyBidOffer": 17400.0,
+					"BidT1": 0.02,
+					"BidT2": 0.01,
+					"BidT3": null,
+					"BidT4": null,
+					"BidT5": null
+				},
+				{
+					"id": 269306.0,
+					"RowHighlight": false,
+					"UnderlyBidOffer": 17425.0,
+					"BidT1": 0.02,
+					"BidT2": 0.01,
+					"BidT3": null,
+					"BidT4": null,
+					"BidT5": null
+				},
+				{
+					"id": 269331.0,
+					"RowHighlight": false,
+					"UnderlyBidOffer": 17450.0,
+					"BidT1": 0.02,
+					"BidT2": 0.01,
+					"BidT3": null,
+					"BidT4": null,
+					"BidT5": null
+				}
+			]
+		},
+		"DwMarketInfo": {
+			"LastPrice": 0.04,
+			"Change": 0.01,
+			"ChangePercent": 33.33,
+			"Bid": 0.04,
+			"Offer": 0.05,
+			"High": 0.05,
+			"Low": 0.04,
+			"Ceiling": 0.6,
+			"Floor": 0.01,
+			"Volume": 344800,
+			"LastUpdate": "\/Date(1722591660000)\/"
+		},
+		"UnderlyMarketInfo": {
+			"LastPrice": 16949.0,
+			"Change": -18.0,
+			"ChangePercent": -0.11,
+			"Bid": 16947.0,
+			"Offer": 16950.0,
+			"High": 16977.0,
+			"Low": 16949.0,
+			"Ceiling": 19900.0,
+			"Floor": 14710.0,
+			"Volume": 688,
+			"LastUpdate": "\/Date(1722591660000)\/"
+		},
+		"dwCalPriceInfo": {
+			"UnderlyCalPriceDisplay": 16950.0,
+			"UnderlyPriceChangePercent": 0.0,
+			"DwPriceChangePercent": 0.0
+		}
+	},
+	"Total": 0,
+	"TotalItems": -1
+}
