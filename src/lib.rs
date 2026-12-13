@@ -321,6 +321,18 @@ pub mod instrument {
         use std::pin::Pin;
         use futures::future::Future;
         */
+
+        pub trait DWPricePair {
+            type UnderlyingType: PartialOrd + std::fmt::Debug;
+            type DWType: PartialOrd + std::fmt::Debug;
+
+            /// Returns the list of underlying-DW prices.
+            /// 
+            /// # Arguments
+            /// 
+            /// * `dw_info` - Information of DW, including underlying symbol.
+            async fn get_underlying_dw_price_pairs ( dw_info: &dw::DWInfo ) -> Result<Vec<(Self::UnderlyingType, Self::DWType)>, Error>;
+        }
         
         /// Trait of DW price table
         #[trait_variant::make(Send)]
@@ -328,30 +340,12 @@ pub mod instrument {
             type UnderlyingType: PartialOrd + std::fmt::Debug;
             type DWType: PartialOrd + std::fmt::Debug;
             
-            // // Returns next returning web content, pretending the connection to outside website.
-            // #[cfg(test)]
-            // fn mock_next_return(&self) -> String;
-            
-            // // Pushes queued returning web content.
-            // #[cfg(test)]
-            // fn mock_push_return(&self, retn: String);
-
-            /*
-            type TableResult = Result<HashMap<U, Vec<D>>, ( )>;
-            type TableResult;
-            */
-            
-            /// Returns the map to underlying-DW prices.get_latest_working_date_time()
+            /// Returns the map to underlying-DW prices.
             /// 
             /// # Arguments
             /// 
-            /// * `underlying_symbol` - Underlying symbol
-            //async fn get_underlying_dw_price_table ( dw_info: &dw::DWInfo ) -> Self::TableResult;
+            /// * `dw_info` - Information of DW, including underlying symbol
             async fn get_underlying_dw_price_table ( dw_info: &dw::DWInfo ) -> Result<HashMap<Self::UnderlyingType, Vec<Self::DWType>>, Error>;
-            //async fn get_underlying_dw_price_table ( dw_info: &dw::DWInfo ) -> Option<HashMap<U, Vec<D>>>;
-            //fn get_underlying_dw_price_table ( dw_info: &dw::DWInfo ) -> Pin<Box<dyn Future<Output = Result<HashMap<U, Vec<D>>, ()>> + Send>>;
-            //fn get_underlying_dw_price_table ( dw_info: &dw::DWInfo ) -> dyn Future<Output = Option<HashMap<U, Vec<D>>>> + '_;
-            //fn get_underlying_dw_price_table ( dw_info: &dw::DWInfo ) -> Option<HashMap<U, Vec<D>>>;
         }
         
         pub mod dw_price_table {
@@ -662,7 +656,11 @@ pub mod instrument {
             
             #[snafu(display("Unsupported DW table scraping: {}", "broker_id"))]
             UnsupportedDWTableScraping{broker_id: u8},
-            
+
+            #[snafu(display("Failed to connect: {}", "symbol"))]
+            // FailedConnection{symbol: Box<str>, inner_err: Option<Box<dyn std::error::Error + Send + Sync + 'static>>},   // PROBLEM: cannot derive PartialEq
+            FailedConnection{symbol: Box<str>, info: Option<String>},
+
             #[snafu(display("Test"))]
             Test,
         }
